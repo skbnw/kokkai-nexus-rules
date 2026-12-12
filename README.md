@@ -1,3 +1,5 @@
+> このリポジトリの更新は終了しました。PoliData のルールの後継は、非公開の正本へ移りました。
+
 # kokkai-nexus-rules
 
 Kokkai Nexus / PoliDATA 系全リポジトリの共通規範を保持する軽量リポジトリ。
